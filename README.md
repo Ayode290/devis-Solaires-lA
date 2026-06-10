@@ -1,5 +1,5 @@
 # Devise Solaires IA
-
+Demo en live https://8tfcz7hwg4garzyd2xeyxb.streamlit.app/~/+/#agent-de-maintenance-predictive
 Agent IA qui génère un devis photovoltaïque complet en moins de 2 min pour le Bénin. Projet soumis à AI Hackathon.
 
 ## 1. Le Problème
